@@ -1,0 +1,9 @@
+{
+  "source_sha256": "bb14c3e5afd1fa4bd796b37d0ab86ddc984dc8ee3eb91d2c1baa2adec4b3f124",
+  "questions": 32,
+  "index_seconds": 6.24,
+  "source": "PROJECT_ROOT\\app\\rag_pdf_chatbot.py",
+  "fresh_thread_per_question": true,
+  "run_note": "Combined results across resumed evaluation executions. Retained successful answers; retried transport errors only. Added 25-second request timeouts, 12-second pacing between questions, and 35-second backoff on HTTP 429. Original model generation parameters preserved.",
+  "source_unchanged": true
+}

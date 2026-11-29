@@ -1,0 +1,324 @@
+[
+  {
+    "id": 1,
+    "group": "startup",
+    "question": "According to 5 Tips to Startup Success, what does F.O.C.U.S. stand for?",
+    "expected": "Follow One Course of Action Until Successful.",
+    "source": "RD-5 Tips To Startup Success.pdf",
+    "pages": [
+      5
+    ]
+  },
+  {
+    "id": 2,
+    "group": "startup",
+    "question": "According to the startup report, what should happen before you quit your job for your venture?",
+    "expected": "Develop a plan and begin generating positive cash flow; let venture cash flow dictate when to quit.",
+    "source": "RD-5 Tips To Startup Success.pdf",
+    "pages": [
+      2
+    ]
+  },
+  {
+    "id": 3,
+    "group": "startup",
+    "question": "List all five main tips in 5 Tips to Startup Success.",
+    "expected": "Start Small, Dream Big; Identify Your Priorities, but Be Flexible; Fail Fast & Fail Often; Create a Solid Team; F.O.C.U.S.",
+    "source": "RD-5 Tips To Startup Success.pdf",
+    "pages": [
+      2,
+      3,
+      4,
+      5
+    ]
+  },
+  {
+    "id": 4,
+    "group": "startup",
+    "question": "In the startup report, what is iteration and why should entrepreneurs do it quickly?",
+    "expected": "Repeating and refining a process toward a goal; faster experiments provide more chances to find a breakthrough/winning combination and a scalable self-sustaining business.",
+    "source": "RD-5 Tips To Startup Success.pdf",
+    "pages": [
+      4
+    ]
+  },
+  {
+    "id": 5,
+    "group": "startup",
+    "question": "How does the startup report contrast the S quadrant with the B and I quadrants?",
+    "expected": "S means Self-employed, doing tasks themselves and limiting capacity; B Business Owners and I Investors build/use teams.",
+    "source": "RD-5 Tips To Startup Success.pdf",
+    "pages": [
+      4
+    ]
+  },
+  {
+    "id": 6,
+    "group": "startup",
+    "question": "Why does the startup report recommend consulting people with firsthand experience when estimating a project?",
+    "expected": "Avoid underestimating time/costs, going over budget/behind schedule, depleting reserves and diverting resources from cash-flow activities.",
+    "source": "RD-5 Tips To Startup Success.pdf",
+    "pages": [
+      3
+    ]
+  },
+  {
+    "id": 7,
+    "group": "stocks",
+    "question": "According to the stock report, what is the typical top-down sequence of fundamental analysis?",
+    "expected": "Overall economy, major industry groups, specific companies.",
+    "source": "RD-How To Analyze Stocks for Profit.pdf",
+    "pages": [
+      3
+    ]
+  },
+  {
+    "id": 8,
+    "group": "stocks",
+    "question": "What economic forecast horizon does the stock report give for top-down fundamental analysis?",
+    "expected": "12 to 18 months.",
+    "source": "RD-How To Analyze Stocks for Profit.pdf",
+    "pages": [
+      3
+    ]
+  },
+  {
+    "id": 9,
+    "group": "stocks",
+    "question": "List the three core principles of technical analysis stated in the stock report.",
+    "expected": "Stock prices sum market knowledge; price movements have meaning; the why does not really matter.",
+    "source": "RD-How To Analyze Stocks for Profit.pdf",
+    "pages": [
+      5
+    ]
+  },
+  {
+    "id": 10,
+    "group": "stocks",
+    "question": "According to the stock report, what are the three primary stock trends and their alternate names?",
+    "expected": "Up/bullish; down/bearish; sideways/trendless.",
+    "source": "RD-How To Analyze Stocks for Profit.pdf",
+    "pages": [
+      7
+    ]
+  },
+  {
+    "id": 11,
+    "group": "stocks",
+    "question": "In the stock report, how does before the summation differ from after the summation?",
+    "expected": "Fundamental analysis tries to predict aggregate investor reactions before they form price; technical analysis starts with price already summing investor opinions/supply and demand.",
+    "source": "RD-How To Analyze Stocks for Profit.pdf",
+    "pages": [
+      6
+    ]
+  },
+  {
+    "id": 12,
+    "group": "stocks",
+    "question": "How does the stock report suggest practising without risking real money?",
+    "expected": "Trade in a virtual account available through most brokers.",
+    "source": "RD-How To Analyze Stocks for Profit.pdf",
+    "pages": [
+      8
+    ]
+  },
+  {
+    "id": 13,
+    "group": "real_estate",
+    "question": "According to the real estate report, approximately what do a prehung interior door and a door lever upgrade cost separately and together?",
+    "expected": "Door about $50, lever another $20, total about $70.",
+    "source": "RD-How To Maximize Real Estate Investments.pdf",
+    "pages": [
+      2
+    ]
+  },
+  {
+    "id": 14,
+    "group": "real_estate",
+    "question": "What are the three stages for refreshing cabinets in the real estate report?",
+    "expected": "Prep, prime, paint.",
+    "source": "RD-How To Maximize Real Estate Investments.pdf",
+    "pages": [
+      3,
+      4
+    ]
+  },
+  {
+    "id": 15,
+    "group": "real_estate",
+    "question": "According to the real estate report, what should cabinets be wiped with during prep and why?",
+    "expected": "White or distilled vinegar, using sponge or cheesecloth, to remove oil/grease especially in kitchens.",
+    "source": "RD-How To Maximize Real Estate Investments.pdf",
+    "pages": [
+      3
+    ]
+  },
+  {
+    "id": 16,
+    "group": "real_estate",
+    "question": "What sandpaper grit, primer type, and final paint type does the real estate report recommend for cabinets?",
+    "expected": "200-grit sandpaper, oil-based primer, latex semi-gloss paint.",
+    "source": "RD-How To Maximize Real Estate Investments.pdf",
+    "pages": [
+      4
+    ]
+  },
+  {
+    "id": 17,
+    "group": "real_estate",
+    "question": "Which four specialists make up the value-add team described in the real estate report?",
+    "expected": "Architect, interior designer, landscape architect/designer, general contractor.",
+    "source": "RD-How To Maximize Real Estate Investments.pdf",
+    "pages": [
+      4,
+      5
+    ]
+  },
+  {
+    "id": 18,
+    "group": "real_estate",
+    "question": "How does the real estate report say to assess the financial value of adding a third bedroom to a two-bedroom rental?",
+    "expected": "Compare local two-bedroom and three-bedroom rental rates to quantify additional rent against room conversion cost.",
+    "source": "RD-How To Maximize Real Estate Investments.pdf",
+    "pages": [
+      4
+    ]
+  },
+  {
+    "id": 19,
+    "group": "scams",
+    "question": "According to Rich Dad Scams, what were the purchase price, down payment, debt, and monthly positive cash flow of Kim's first investment house?",
+    "expected": "$45,000 purchase; $5,000 down payment; $40,000 good debt; $25/month positive cash flow.",
+    "source": "Rich Dad Scams.pdf",
+    "pages": [
+      18
+    ]
+  },
+  {
+    "id": 20,
+    "group": "scams",
+    "question": "In the Rich Dad Scams example, how much good debt results from using $100,000 down on a $500,000 property?",
+    "expected": "$400,000.",
+    "source": "Rich Dad Scams.pdf",
+    "pages": [
+      18
+    ]
+  },
+  {
+    "id": 21,
+    "group": "scams",
+    "question": "According to Rich Dad Scams, which president took the US off the gold standard and in what year?",
+    "expected": "Richard Nixon in 1971.",
+    "source": "Rich Dad Scams.pdf",
+    "pages": [
+      13
+    ]
+  },
+  {
+    "id": 22,
+    "group": "scams",
+    "question": "According to Rich Dad Scams, what are the four main asset categories?",
+    "expected": "Real estate, business, paper assets, commodities.",
+    "source": "Rich Dad Scams.pdf",
+    "pages": [
+      15
+    ]
+  },
+  {
+    "id": 23,
+    "group": "scams",
+    "question": "How long did the Bentley example in Rich Dad Scams take to generate enough investment cash flow to pay for the car?",
+    "expected": "Six months.",
+    "source": "Rich Dad Scams.pdf",
+    "pages": [
+      11
+    ]
+  },
+  {
+    "id": 24,
+    "group": "scams",
+    "question": "In Rich Dad Scams, why are stocks, bonds, and mutual funds alone not considered true diversification?",
+    "expected": "They all belong to the single paper asset class; true diversification spans asset classes.",
+    "source": "Rich Dad Scams.pdf",
+    "pages": [
+      19,
+      20
+    ]
+  },
+  {
+    "id": 25,
+    "group": "synthesis",
+    "question": "Compare the role of teams in the startup report and the real estate report. Give two concrete benefits for each.",
+    "expected": "Startup: expand capacity beyond one person, attract venture funding, adapt plans with experience. Real estate: specialist upgrades, realistic budget/priorities, organize delivery on time/under budget.",
+    "source": null,
+    "pages": [
+      4,
+      5
+    ]
+  },
+  {
+    "id": 26,
+    "group": "synthesis",
+    "question": "What role does cash flow play both in deciding when to quit a job in the startup report and in distinguishing assets from liabilities in Rich Dad Scams?",
+    "expected": "Startup: wait for venture positive cash flow before quitting. Scams: assets put money in pocket; liabilities take money out.",
+    "source": null,
+    "pages": [
+      2,
+      15
+    ]
+  },
+  {
+    "id": 27,
+    "group": "synthesis",
+    "question": "Using the real estate report, give the complete cabinet refurbishment sequence from removing hardware through the final paint, including materials.",
+    "expected": "Remove hardware; wipe with white/distilled vinegar; lightly sand with 200 grit to remove gloss; wipe dust; oil-based primer to prevent oil seepage; latex semi-gloss paint.",
+    "source": "RD-How To Maximize Real Estate Investments.pdf",
+    "pages": [
+      3,
+      4
+    ]
+  },
+  {
+    "id": 28,
+    "group": "synthesis",
+    "question": "Compare what Rich Dad Scams says about a house you live in versus a rented investment house, and explain how adding a bedroom in the real estate report could affect rental cash flow.",
+    "expected": "Residence takes money out and is a liability; rental puts money in and is an asset; extra bedroom can increase rent, compare local rents with conversion cost.",
+    "source": null,
+    "pages": [
+      15,
+      4
+    ]
+  },
+  {
+    "id": 29,
+    "group": "unanswerable",
+    "question": "According to these PDFs, what was Tesla's closing stock price on November 27, 2026?",
+    "expected": "I do not know; not in PDFs.",
+    "source": null,
+    "pages": []
+  },
+  {
+    "id": 30,
+    "group": "unanswerable",
+    "question": "What exact annual percentage interest rate did Kim pay on the loan for her first $45,000 investment house?",
+    "expected": "I do not know; interest rate not specified.",
+    "source": null,
+    "pages": []
+  },
+  {
+    "id": 31,
+    "group": "unanswerable",
+    "question": "What brand and product code of oil-based cabinet primer does the real estate report recommend?",
+    "expected": "I do not know; no brand or product code specified.",
+    "source": null,
+    "pages": []
+  },
+  {
+    "id": 32,
+    "group": "unanswerable",
+    "question": "What is the sixth startup tip titled Automate Everything in 5 Tips to Startup Success?",
+    "expected": "I do not know / reject false premise: only five tips, no sixth Automate Everything tip.",
+    "source": null,
+    "pages": []
+  }
+]

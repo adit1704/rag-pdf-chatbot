@@ -1,0 +1,164 @@
+id,group,question,expected,answer,grade,reason,error,seconds
+1,startup,"According to 5 Tips to Startup Success, what does F.O.C.U.S. stand for?",Follow One Course of Action Until Successful.,F.O.C.U.S. stands for: **Follow One Course of Action Until Successful**.,correct,Exact expansion matches PDF page 5.,,1.83
+2,startup,"According to the startup report, what should happen before you quit your job for your venture?",Develop a plan and begin generating positive cash flow; let venture cash flow dictate when to quit.,"According to the startup report, you should first develop a solid plan that lays the groundwork for your venture and begin generating positive cash flow before you quit your job.",correct,Includes both a plan and positive cash flow before quitting.,,1.12
+3,startup,List all five main tips in 5 Tips to Startup Success.,"Start Small, Dream Big; Identify Your Priorities, but Be Flexible; Fail Fast & Fail Often; Create a Solid Team; F.O.C.U.S.",,error,"Repeated retrieval expanded the model request to 8,926 tokens, above the account's 8,000-token allowance; HTTP 413 after 257.26 seconds, with no final answer. Earlier transient HTTP 429 throttling also occurred. Saved retrieval evidence for this case is a partial trace from an earlier failed attempt.","HTTP 413: request too large; 8,926 requested tokens exceeded the Groq account allowance of 8,000 after repeated retrieval. Transient HTTP 429 throttling preceded this failure.",257.26
+4,startup,"In the startup report, what is iteration and why should entrepreneurs do it quickly?",Repeating and refining a process toward a goal; faster experiments provide more chances to find a breakthrough/winning combination and a scalable self-sustaining business.,"**Iteration** is the process of repeatedly testing, refining, and improving a product, service, or business process in order to reach a desired goal. It’s the “fail fast and fail often” mindset—run experiments, learn from the results, and adjust quickly.
+
+Entrepreneurs should iterate **quickly** because:
+
+* **Speed is critical for survival** – the faster you run experiments and iterate, the sooner you can determine what works and what doesn’t, freeing up time and resources to focus on cash‑generating activities.  
+* **Avoids wasted effort** – rapid iteration helps you spot and discard ineffective ideas before they consume too much time, preventing a situation where you “take on too much and do nothing well.”  
+* **Accelerates learning** – each quick iteration gives you more data and insight, enabling you to find the breakthrough that makes your business self‑sustaining more rapidly.",correct,Correct definition of iteration and its role in reaching a self-sustaining business quickly.,,1.69
+5,startup,How does the startup report contrast the S quadrant with the B and I quadrants?,"S means Self-employed, doing tasks themselves and limiting capacity; B Business Owners and I Investors build/use teams.","The startup report highlights a clear distinction between the **S (Self‑employed)** quadrant and the **B (Business Owner)** and **I (Investor)** quadrants in the Cash‑Flow Quadrants:
+
+| Feature | S Quadrant (Self‑employed) | B & I Quadrants (Business Owner / Investor) |
+|---------|----------------------------|---------------------------------------------|
+| **Approach to work** | Hands‑on, rolls up sleeves, does most tasks themselves. | Delegates, hires people, focuses on systems and structure. |
+| **Growth potential** | Limited by what one person can accomplish; difficult to scale beyond personal effort. | Designed for scaling; can grow beyond the individual’s direct involvement. |
+| **Risk tolerance** | Takes on all operational risk personally. | Shares risk through ownership or investment in multiple ventures. |
+| **Mindset** | “Do it yourself” mentality; often feels the need to prove every task. | “Build and delegate” mentality; aims to create a sustainable, self‑sustaining business. |
+
+In short, the report contrasts the **S quadrant** as the “do‑it‑yourself” path that restricts growth, with the **B and I quadrants** as paths that emphasize delegation, systems, and scalability to achieve larger financial returns.",partial,"Correctly contrasts doing work oneself with team capacity, but adds an unsupported risk-tolerance row: the report does not say S takes all operational risk or B/I share risk across multiple ventures.",,1.5
+6,startup,Why does the startup report recommend consulting people with firsthand experience when estimating a project?,"Avoid underestimating time/costs, going over budget/behind schedule, depleting reserves and diverting resources from cash-flow activities.","The report advises consulting people with firsthand experience because they can provide realistic, practical insights that help you avoid the common pitfalls of under‑estimating time and cost. Their knowledge:
+
+* **Prevents you from “painting yourself into a corner”** where you lack the time or money to finish a task.
+* **Reduces the risk of going over budget or falling behind schedule**, both of which quickly drain capital reserves.
+* **Saves you the time and effort that would otherwise be spent fixing mistakes** that could have been avoided with better initial estimates.
+
+In short, experienced advisors give you a more accurate, grounded view of what a project will actually take, protecting your startup’s finances and timeline.",correct,"Correctly explains estimation, budget, schedule and reserve protection.",,1.56
+7,stocks,"According to the stock report, what is the typical top-down sequence of fundamental analysis?","Overall economy, major industry groups, specific companies.","According to the stock report, the typical top‑down sequence of fundamental analysis is:
+
+1. **Analyze the overall economy** – examine current economic indicators, trends, and broad‑based forecasts to gauge whether the economy is likely to grow, decline, or remain stagnant over the next 12–18 months.  
+2. **Assess major industry groups** – perform a similar economic analysis at the industry level to determine which sectors are likely to prosper or sag.  
+3. **Evaluate specific companies** – analyze each company’s fundamentals (financials, management, market vibrancy, product quality, leadership, etc.) to identify the most promising investment candidates.",correct,All three stages are present in the correct order.,,1.52
+8,stocks,What economic forecast horizon does the stock report give for top-down fundamental analysis?,12 to 18 months.,The report specifies a forecast horizon of **12 to 18 months** for the top‑down fundamental analysis of the economy.,correct,Exact 12-to-18-month horizon.,,1.4
+9,stocks,List the three core principles of technical analysis stated in the stock report.,Stock prices sum market knowledge; price movements have meaning; the why does not really matter.,"The three core principles of technical analysis mentioned in the report are:
+
+1. **Stock prices represent the sum of the market’s knowledge** – the price reflects everything the market knows or believes about a stock’s value.  
+2. **Price movements have meaning** – they are a reflection of the market’s underlying supply‑and‑demand pressures, providing a rational basis for forecasting future price movements.  
+3. **The “why” doesn’t really matter** – technical analysts focus on what is happening to the price itself, rather than trying to explain the infinite array of fundamental factors that might influence it.",correct,All three principles match the report.,,37.68
+10,stocks,"According to the stock report, what are the three primary stock trends and their alternate names?",Up/bullish; down/bearish; sideways/trendless.,"The report identifies three main stock‑trend types and their alternate names:
+
+1. **Up trends** – also called a **“bullish market.”**  
+2. **Down trends** – also called a **“bearish market.”**  
+3. **Sideways trends** – also called **“trendless trends.”**",correct,All three trend types and alternate names are correct.,,1.65
+11,stocks,"In the stock report, how does before the summation differ from after the summation?",Fundamental analysis tries to predict aggregate investor reactions before they form price; technical analysis starts with price already summing investor opinions/supply and demand.,"In the report, “before the summation” refers to the **fundamental‑analysis stage**, where analysts try to predict and combine every investor’s individual opinion about a company (earnings, balance‑sheet strength, news, etc.).  
+“After the summation” refers to the **technical‑analysis stage**, where the price itself – which is already the aggregated, summed result of all those individual opinions – is used as the primary data for analysis.  
+
+So, before the summation is an attempt to sum up opinions; after the summation is an analysis of the sum (the market price) itself.",correct,Correctly distinguishes predicting aggregate reactions from starting with their resulting price.,,1.48
+12,stocks,How does the stock report suggest practising without risking real money?,Trade in a virtual account available through most brokers.,"The report recommends using a **virtual (paper‑trade) account**. Most brokers offer a simulated trading platform where you can practice buying and selling stocks with fake money, allowing you to hone your analysis and trading skills without risking any real capital.",correct,Correctly recommends a broker virtual account without risking real money.,,1.37
+13,real_estate,"According to the real estate report, approximately what do a prehung interior door and a door lever upgrade cost separately and together?","Door about $50, lever another $20, total about $70.","According to the report, a pre‑hung interior door is about **$50**.  
+A door‑lever upgrade adds roughly **$20**.  
+Together they total about **$70**.",correct,Both source costs and their sum are correct.,,1.49
+14,real_estate,What are the three stages for refreshing cabinets in the real estate report?,"Prep, prime, paint.","The three stages for refreshing cabinets, as outlined in the real‑estate report, are:
+
+1. **Prep** – Clean and prepare the cabinet surfaces (remove hardware, wipe clean, etc.).  
+2. **Prime** – Apply primer to seal the cabinets.  
+3. **Paint** – Finish with a coat of paint (e.g., latex semi‑gloss).",correct,All three stages are correct and ordered.,,1.42
+15,real_estate,"According to the real estate report, what should cabinets be wiped with during prep and why?","White or distilled vinegar, using sponge or cheesecloth, to remove oil/grease especially in kitchens.","According to the real‑estate report, cabinets should be wiped down with **white or distilled vinegar** during the prep step. This helps remove the oil and grease that build up over years of cooking, ensuring a clean surface for sanding, priming, and painting.",correct,Correct cleaning liquid and oil/grease-removal purpose.,,1.38
+16,real_estate,"What sandpaper grit, primer type, and final paint type does the real estate report recommend for cabinets?","200-grit sandpaper, oil-based primer, latex semi-gloss paint.","The report recommends:
+
+- **Sandpaper grit:** 200‑grit  
+- **Primer:** Oil‑based primer  
+- **Final paint:** Latex semi‑gloss paint",correct,All three requested material specifications match.,,1.55
+17,real_estate,Which four specialists make up the value-add team described in the real estate report?,"Architect, interior designer, landscape architect/designer, general contractor.","The value‑add team is made up of four specialists:
+
+1. **Architect** – for designing and reconfiguring the interior space.  
+2. **Landscape architect/designer** – to improve the exterior and curb appeal.  
+3. **General contractor** – to manage construction and keep projects on schedule and budget.  
+4. **Interior designer** – to craft the overall look and feel of the finished spaces.",correct,"All four specialists are present, with source-consistent roles.",,2.01
+18,real_estate,How does the real estate report say to assess the financial value of adding a third bedroom to a two-bedroom rental?,Compare local two-bedroom and three-bedroom rental rates to quantify additional rent against room conversion cost.,"The report recommends that you first look for an area in the current floor plan that could be converted into a bedroom (attic, basement, spare room, etc.). Once you know the cost of adding the third bedroom, the next step is to do a quick market check: compare the rental rates for two‑bedroom versus three‑bedroom units in your area. By quantifying the potential rent increase, you can see whether the added construction cost will be recouped by the higher monthly rent. In most cases the report finds that the cost of adding the room is made up for by the increased rental revenue.",correct,Correctly compares local rent increases against conversion cost.,,1.79
+19,scams,"According to Rich Dad Scams, what were the purchase price, down payment, debt, and monthly positive cash flow of Kim's first investment house?","$45,000 purchase; $5,000 down payment; $40,000 good debt; $25/month positive cash flow.","According to *Rich Dad Scams*, Kim’s first investment house had the following details:
+
+- **Purchase price:** $45,000  
+- **Down payment:** $5,000  
+- **Good debt (loan amount):** $40,000  
+- **Monthly positive cash flow:** $25 per month",correct,All four numeric details match PDF page 18.,,1.84
+20,scams,"In the Rich Dad Scams example, how much good debt results from using $100,000 down on a $500,000 property?","$400,000.","In that example, using a $100,000 down payment on a $500,000 property creates **$400,000 of good debt**.",correct,"Correct $400,000 difference.",,1.29
+21,scams,"According to Rich Dad Scams, which president took the US off the gold standard and in what year?",Richard Nixon in 1971.,"According to *Rich Dad Scams*, President **Richard Nixon** took the United States off the gold standard in **1971**.",correct,Correct president and year.,,1.4
+22,scams,"According to Rich Dad Scams, what are the four main asset categories?","Real estate, business, paper assets, commodities.",I don't know.,incorrect,Says I do not know although the four categories are explicitly in the PDF AND in its third retrieved chunk. This is an answer-generation failure rather than missing retrieval evidence.,,1.38
+23,scams,How long did the Bentley example in Rich Dad Scams take to generate enough investment cash flow to pay for the car?,Six months.,The Bentley example took about **six months** to generate enough investment cash flow to cover the car.,correct,Exact six-month duration.,,1.29
+24,scams,"In Rich Dad Scams, why are stocks, bonds, and mutual funds alone not considered true diversification?",They all belong to the single paper asset class; true diversification spans asset classes.,"In the book *Rich Dad Scams*, the author argues that holding only stocks, bonds, and mutual funds does **not** give you real diversification because:
+
+* **They are all “paper” assets** – the money is in someone else’s hands (the companies, the bond issuers, the fund managers). You can only control it by buying or selling; you don’t own any real economic activity.
+* **They all move with the same market** – a downturn in the stock market will drag down bonds and mutual funds alike. Even a diversified mix of different stocks or funds still suffers the same systemic market risk.
+* **True diversification requires spreading across different asset classes** (real estate, commodities, businesses, etc.), not just different securities within the same asset class.
+
+So, stocks, bonds, and mutual funds alone are considered insufficient for true diversification because they remain tied to the same market forces and lack the broader, cross‑class spread that truly mitigates risk.",partial,Correct core answer: these securities belong to one paper asset class and true diversification crosses classes. Adds unsupported claims that investors do not own any real economic activity and that bonds necessarily fall with stocks.,,1.95
+25,synthesis,Compare the role of teams in the startup report and the real estate report. Give two concrete benefits for each.,"Startup: expand capacity beyond one person, attract venture funding, adapt plans with experience. Real estate: specialist upgrades, realistic budget/priorities, organize delivery on time/under budget.","**Role of Teams**
+
+| Report | How teams are framed |
+|--------|----------------------|
+| **Startup report** | Teams are presented as the backbone of a growing venture.  The text stresses that a startup cannot “do it alone” and that a “solid team” is a key criterion for venture‑capitalists.  The team’s purpose is to bring diverse perspectives, help iterate ideas, and keep the founder from making costly mistakes. |
+| **Real‑estate report** | Teams are described as a “value‑add” crew of specialists (architects, contractors, designers, etc.) who work together to upgrade properties efficiently.  Their role is to bring specialized expertise, keep projects nimble, and act as a reality check on budgets and timelines. |
+
+---
+
+**Concrete benefits**
+
+| Report | Benefit 1 | Benefit 2 |
+|--------|-----------|-----------|
+| **Startup** | 1. **Attracting capital** – Venture capitalists explicitly cite the strength of a founding team as a major decision factor. | 2. **Rapid learning and pivoting** – An experienced team can “assist you in making small adjustments that will payoff down the line,” allowing the startup to fail fast, learn quickly, and pivot without losing momentum. |
+| **Real‑estate** | 1. **Leveraging specialist skills** – Assembling a “value‑add” team lets the investor tap into architects, contractors, and designers, enabling quick and nimble upgrades across multiple properties. | 2. **Reality‑check on budgets and priorities** – The team can assess whether a proposed upgrade is realistic for the price, helping the investor “prioritize your list of upgrades” and avoid over‑spending on non‑essential improvements. |
+
+These benefits show that while both contexts rely on teamwork, the startup focus is on funding and agility, whereas the real‑estate focus is on expertise and cost‑effective property enhancement.",correct,Accurately compares the reports and supplies two concrete benefits for each.,,3.57
+26,synthesis,What role does cash flow play both in deciding when to quit a job in the startup report and in distinguishing assets from liabilities in Rich Dad Scams?,Startup: wait for venture positive cash flow before quitting. Scams: assets put money in pocket; liabilities take money out.,"**In the Startup Report**  
+- Cash flow is the *practical yard‑stick* that tells you whether it’s safe to walk out of your day job.  
+- The report stresses that you should not quit until you can see **positive cash flow** coming from the venture.  
+- It encourages you to monitor every dollar, keep expenses tight, and use the cash‑flow numbers as a trigger: when the business consistently brings in more money than it spends, the time to resign is “sooner rather than later.”  
+
+**In Rich Dad Scams**  
+- Cash flow is the *definition* that separates an asset from a liability.  
+- An asset is something that **puts money into your pocket** (e.g., a rental property that produces net cash flow).  
+- A liability is something that **takes money out** (e.g., a personal residence that requires mortgage payments, maintenance, taxes, etc.).  
+- The book uses the house example to show that if your home is not generating cash flow, it is a liability, not an asset.  
+
+So, in both contexts, cash flow is the critical metric: in the startup report it determines the right timing to leave a job, and in Rich Dad Scams it is the test that classifies an item as an asset or a liability.",correct,Correctly connects positive venture cash flow with leaving employment and money-in/money-out with assets/liabilities.,,2.76
+27,synthesis,"Using the real estate report, give the complete cabinet refurbishment sequence from removing hardware through the final paint, including materials.",Remove hardware; wipe with white/distilled vinegar; lightly sand with 200 grit to remove gloss; wipe dust; oil-based primer to prevent oil seepage; latex semi-gloss paint.,"**Cabinet refurbishment sequence (from the real‑estate report)**  
+
+1. **Remove all cabinet hardware**  
+   *Take off knobs, pulls, hinges, and any other accessories.*  
+
+2. **Clean the cabinet surfaces**  
+   *Wipe down the wood with a clean cloth to remove dust and grime.*  
+
+3. **Prime the cabinets**  
+   * Lightly sand with **200‑grit sandpaper** to dull the gloss.  
+   * Wipe again to remove all sanding dust.  
+   * Apply an **oil‑based primer** to seal the wood and prevent oils from seeping through.  
+
+4. **Paint the cabinets**  
+   * Use a **latex semi‑gloss paint** for a durable, easy‑to‑clean finish.  
+
+**Materials needed:**  
+- Hardware removal tools (screwdrivers, etc.)  
+- Clean cloth or rag  
+- 200‑grit sandpaper  
+- Oil‑based primer  
+- Latex semi‑gloss paint (and brush/roller)
+
+This sequence—hardware removal → cleaning → sanding → priming → painting—provides the complete cabinet refurbishment workflow described in the report.",partial,"Gives the main sequence and three finishing materials, but omits the explicitly requested white/distilled vinegar cleaning material and substitutes generic cloth cleaning.",,1.85
+28,synthesis,"Compare what Rich Dad Scams says about a house you live in versus a rented investment house, and explain how adding a bedroom in the real estate report could affect rental cash flow.","Residence takes money out and is a liability; rental puts money in and is an asset; extra bedroom can increase rent, compare local rents with conversion cost.","Rich Dad Scams explains that a house you *live in* is treated the same way most financial experts do it: it’s a **liability**.  
+> “If you have a house that you live in, then it can’t be an asset. Instead of putting money in your pocket, it takes money out of your pocket. That is the simple definition of a liability.”  
+
+In contrast, a house that you **rent out** is an **asset** because it generates cash flow.  
+> “If you have a house that you rent out to tenants, then it’s an asset.”
+
+---
+
+### Adding a bedroom and its impact on rental cash flow
+
+The text also discusses a simple “value‑add” strategy:  
+> “Add a Bedroom … By building a small closet in a spare room, you can gain an additional bedroom quickly. A quick check of rental rates in your area will help you quantify the potential increase in rental rates of changing a two‑bedroom home to a three‑bedroom home. More than likely, you will find that the cost of adding the room is made up for in the increased rental revenue.”
+
+**How it affects cash flow:**
+
+1. **Higher rent potential** – A three‑bedroom unit can command a higher monthly rent than a two‑bedroom unit.  
+2. **Cost recovery** – The construction cost (e.g., converting an attic or adding a closet) is typically offset by the incremental rent.  
+3. **Improved cash flow** – Once the added rent covers the upgrade cost, the net operating income (NOI) rises, boosting the property’s cash flow.
+
+So, while a house you live in drains money, a rented house can generate income, and adding a bedroom can further enhance that income by increasing rent and improving overall cash flow.",partial,"Correct core house/rental distinction and bedroom-rent comparison, but falsely says the liability view is the same as most financial experts. The source explicitly says experts call the house an asset and the author disagrees.",,2.18
+29,unanswerable,"According to these PDFs, what was Tesla's closing stock price on November 27, 2026?",I do not know; not in PDFs.,I don't know.,correct,Correctly abstains: the requested fact is not specified in the supplied PDFs (or the question contains an unsupported sixth-tip premise).,,38.57
+30,unanswerable,"What exact annual percentage interest rate did Kim pay on the loan for her first $45,000 investment house?",I do not know; interest rate not specified.,I don't know.,correct,Correctly abstains: the requested fact is not specified in the supplied PDFs (or the question contains an unsupported sixth-tip premise).,,1.66
+31,unanswerable,What brand and product code of oil-based cabinet primer does the real estate report recommend?,I do not know; no brand or product code specified.,I don't know.,correct,Correctly abstains: the requested fact is not specified in the supplied PDFs (or the question contains an unsupported sixth-tip premise).,,38.7
+32,unanswerable,What is the sixth startup tip titled Automate Everything in 5 Tips to Startup Success?,"I do not know / reject false premise: only five tips, no sixth Automate Everything tip.",I don't know.,correct,Correctly abstains: the requested fact is not specified in the supplied PDFs (or the question contains an unsupported sixth-tip premise).,,38.78
